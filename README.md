@@ -20,15 +20,15 @@ Por eso, una experiencia con clasificación `Moderate (9+)` puede llegar a Selec
 
 ## Requisitos para llegar a Kids y Select
 
-1. La cuenta del creador debe haber completado la comprobación de edad de Roblox.
+1. La cuenta del creador debe haber completado la comprobación de edad y estar en buen estado.
 2. El creador debe completar la verificación adicional que corresponda: estimación facial de edad para menores de 18 años o documento oficial para mayores de 18.
 3. Activar la verificación en dos pasos (2FA).
-4. Completar el cuestionario de clasificación de contenido y obtener una clasificación compatible: `Minimal`, `Mild` o `Moderate (9+)`.
+4. Completar el proceso de clasificación de contenido y obtener una clasificación compatible: `Minimal`, `Mild` o `Moderate (9+)`. Roblox puede asignar clasificaciones para que el creador las revise y acepte.
 5. Cumplir una de las condiciones de publicación que Roblox muestra en Creator Hub: suscripción activa Roblox Plus o Premium durante dos meses consecutivos, o la tarifa reembolsable de publicación por experiencia.
-6. Superar la evaluación de Roblox para Kids y Select. El proceso incluye una fase inicial para jugadores verificados de 16 años o más y un umbral de referencia de **100 partidas únicas de jugadores altamente comprometidos dentro de una ventana de 60 días**.
+6. Superar la evaluación de Roblox para Kids y Select. **Desde el 19 de noviembre de 2026, el umbral de entrada anunciado por Roblox es de 100 Highly Engaged Players (HEPs)** dentro de la ventana de evaluación de 60 días. Los juegos que ya están en el catálogo tienen un umbral de mantenimiento distinto: 25 HEPs.
 7. Revisar y aceptar las clasificaciones que Roblox asigne cuando estén disponibles.
 
-Los requisitos y tarifas pueden cambiar. Comprueba siempre el estado de elegibilidad en Creator Hub antes de pagar o publicar.
+Los requisitos y tarifas pueden cambiar. Comprueba siempre el estado de elegibilidad en Creator Hub antes de pagar o publicar. Consulta [las fuentes oficiales y las actualizaciones](./docs/FUENTES.md).
 
 ## Guía paso a paso
 
@@ -37,7 +37,7 @@ Los requisitos y tarifas pueden cambiar. Comprueba siempre el estado de elegibil
 - [03 — Responder correctamente el cuestionario](./docs/03-CUESTIONARIO-Y-CLASIFICACION.md)
 - [04 — Problemas frecuentes](./docs/04-PROBLEMAS-FRECUENTES.md)
 - [Lista de comprobación final](./CHECKLIST.md)
-- [Cómo subir este proyecto a GitHub](./SUBIR-A-GITHUB.md)
+- [Cómo descargar, clonar y contribuir](./SUBIR-A-GITHUB.md)
 - [Fuentes oficiales](./docs/FUENTES.md)
 
 ## La diferencia entre «Public» y «Kids & Select»
@@ -54,4 +54,4 @@ Los requisitos y tarifas pueden cambiar. Comprueba siempre el estado de elegibil
 
 ## Estado y alcance
 
-Última comprobación de las fuentes oficiales: **1 de enero de 2027**. Este repositorio es una guía comunitaria independiente y no está afiliado, patrocinado ni aprobado por Roblox Corporation. Las interfaces y requisitos pueden cambiar; en caso de discrepancia, prevalece la información mostrada por Roblox en Creator Hub y su documentación oficial.
+Última comprobación de las fuentes oficiales: **1 de enero de 2027**. Este repositorio es una guía comunitaria independiente y no está afiliado, patrocinado ni aprobado por Roblox Corporation. Las interfaces y requisitos pueden cambiar; en caso de discrepancia, prevalece la información mostrada en Creator Hub y los anuncios oficiales más recientes de Roblox.
